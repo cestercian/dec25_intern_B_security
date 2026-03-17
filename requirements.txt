@@ -137,7 +137,7 @@ proto-plus==1.27.0
     #   google-cloud-appengine-logging
     #   google-cloud-logging
     #   google-cloud-secret-manager
-protobuf==6.33.2
+protobuf==6.33.5
     # via
     #   google-api-core
     #   google-cloud-appengine-logging
@@ -150,7 +150,7 @@ protobuf==6.33.2
     #   proto-plus
 psycopg2-binary==2.9.11
     # via agent-backend (pyproject.toml)
-pyasn1==0.6.1
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -173,7 +173,7 @@ python-dotenv==1.2.1
     #   uvicorn
 python-json-logger==4.0.0
     # via agent-backend (pyproject.toml)
-python-multipart==0.0.21
+python-multipart==0.0.22
     # via fastapi
 pyyaml==6.0.3
     # via uvicorn
@@ -228,7 +228,7 @@ typing-inspection==0.4.2
     # via pydantic
 uritemplate==4.2.0
     # via google-api-python-client
-urllib3==2.6.2
+urllib3==2.6.3
     # via
     #   requests
     #   sentry-sdk
